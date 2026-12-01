@@ -17,10 +17,7 @@ Un seul fichier `index.html` (HTML + CSS + JavaScript, photos incluses). Aucun b
 3. Attendre la propagation (quelques minutes à quelques heures). Le HTTPS est activé automatiquement.
 
 ## À compléter dans index.html avant la mise en ligne
-Rechercher `[` dans le fichier :
-- nom de famille d'Ambre (mentions légales)
-- numéro SIRET
-- hébergeur (Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis)
+Il reste uniquement le numéro SIRET dans les mentions légales : rechercher `[à compléter]` dans le fichier.
 
 ## Modifier le site
 Éditer `index.html`, puis envoyer sur GitHub : Vercel redéploie automatiquement.
